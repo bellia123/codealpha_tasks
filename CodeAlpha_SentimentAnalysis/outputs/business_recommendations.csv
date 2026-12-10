@@ -1,0 +1,9 @@
+Area,Finding,Recommendation
+Customer Satisfaction,Negative sentiment is 5.68%.,Continue monitoring negative feedback and maintain existing customer satisfaction practices.
+Customer Experience,Positive sentiment is 92.96%.,Identify the experiences customers appreciate and maintain these strengths.
+Department Performance,Trend has the lowest average compound sentiment score.,Review customer feedback from this department to identify specific product and service issues.
+Department Performance,Unknown has the highest average compound sentiment score.,Study the customer experiences and product characteristics associated with this department's stronger sentiment.
+Product Divisions,General has the highest number of usable reviews.,Monitor feedback volume and customer satisfaction in this division to understand its importance to customers.
+Customer Segmentation,35-44 is the largest age group by review volume.,Consider this customer segment when developing customer engagement and product communication strategies.
+Review Monitoring,Positive and negative customer reviews contain recurring words.,Monitor frequently occurring words in customer feedback to identify recurring product strengths and complaints.
+Analytical Improvement,VADER uses a general-purpose sentiment lexicon and rule-based scoring.,Manually review a sample of classified reviews and consider a domain-specific NLP model to improve classification accuracy.

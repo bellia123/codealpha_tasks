@@ -1,0 +1,101 @@
+======================================================================
+CUSTOMER REVIEW SENTIMENT ANALYSIS
+CODEALPHA DATA ANALYTICS INTERNSHIP - TASK 4
+======================================================================
+
+1. PROJECT OVERVIEW
+--------------------------------------------------
+This project applies Natural Language Processing (NLP) and VADER sentiment analysis to customer reviews from a Women's Clothing E-Commerce dataset.
+The objective is to identify positive, neutral and negative customer opinions and examine how sentiment varies across ratings, departments, age groups and product divisions.
+
+2. DATASET SUMMARY
+--------------------------------------------------
+Total dataset records: 23,486
+Reviews with usable text: 22,641
+Records without usable review text: 845
+
+3. OVERALL SENTIMENT RESULTS
+--------------------------------------------------
+Positive: 21,048 reviews (92.96%)
+Neutral: 306 reviews (1.35%)
+Negative: 1,287 reviews (5.68%)
+Average compound sentiment score: 0.740
+
+4. DEPARTMENT ANALYSIS
+--------------------------------------------------
+Department with most reviews: Tops
+Department with highest average sentiment: Unknown (0.773)
+Department with lowest average sentiment: Trend (0.632)
+
+5. CUSTOMER AGE ANALYSIS
+--------------------------------------------------
+Largest age group by review volume: 35-44
+Number of reviews: 7,433
+
+6. PRODUCT DIVISION ANALYSIS
+--------------------------------------------------
+Division with the most reviews: General
+
+7. CUSTOMER RATING AND SENTIMENT
+--------------------------------------------------
+Correlation between rating and compound sentiment: 0.471
+Correlation describes association and does not establish causation.
+
+8. FREQUENT WORDS
+--------------------------------------------------
+Common words in positive reviews: love, fit, great, just, fabric, small, color, perfect, flattering, soft
+Common words in negative reviews: just, fabric, fit, small, color, didn, cut, way, disappointed, material
+
+9. BUSINESS RECOMMENDATIONS
+--------------------------------------------------
+
+1. Customer Satisfaction
+Finding: Negative sentiment is 5.68%.
+Recommendation: Continue monitoring negative feedback and maintain existing customer satisfaction practices.
+
+2. Customer Experience
+Finding: Positive sentiment is 92.96%.
+Recommendation: Identify the experiences customers appreciate and maintain these strengths.
+
+3. Department Performance
+Finding: Trend has the lowest average compound sentiment score.
+Recommendation: Review customer feedback from this department to identify specific product and service issues.
+
+4. Department Performance
+Finding: Unknown has the highest average compound sentiment score.
+Recommendation: Study the customer experiences and product characteristics associated with this department's stronger sentiment.
+
+5. Product Divisions
+Finding: General has the highest number of usable reviews.
+Recommendation: Monitor feedback volume and customer satisfaction in this division to understand its importance to customers.
+
+6. Customer Segmentation
+Finding: 35-44 is the largest age group by review volume.
+Recommendation: Consider this customer segment when developing customer engagement and product communication strategies.
+
+7. Review Monitoring
+Finding: Positive and negative customer reviews contain recurring words.
+Recommendation: Monitor frequently occurring words in customer feedback to identify recurring product strengths and complaints.
+
+8. Analytical Improvement
+Finding: VADER uses a general-purpose sentiment lexicon and rule-based scoring.
+Recommendation: Manually review a sample of classified reviews and consider a domain-specific NLP model to improve classification accuracy.
+
+10. VISUALIZATION DELIVERABLES
+--------------------------------------------------
+22 visualizations generated, including an executive dashboard.
+Detailed charts are available in outputs/figures/.
+
+11. METHODOLOGY AND LIMITATIONS
+--------------------------------------------------
+VADER was used as a rule-based sentiment analysis tool. Reviews were classified using compound score thresholds: 0.05 and above for positive, -0.05 and below for negative, and scores between these thresholds for neutral.
+VADER may not fully understand sarcasm, context-specific fashion terminology or complex expressions. The results should therefore be interpreted as automated sentiment estimates rather than verified customer emotions.
+Only reviews with usable text were included in sentiment calculations. The dataset may not represent every customer.
+
+12. CONCLUSION
+--------------------------------------------------
+The project demonstrates how NLP and sentiment analysis can transform written customer feedback into structured information. The findings can help businesses identify customer satisfaction patterns, investigate complaints and make more informed decisions.
+
+======================================================================
+END OF REPORT
+======================================================================
